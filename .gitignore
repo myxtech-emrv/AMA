@@ -1,0 +1,49 @@
+# .gitignore for a typical .NET/Visual Studio project
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# NuGet packages
+*.nupkg
+# NuGet restore
+packages/
+
+# Other files
+*.log
+*.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+*.sln.iml
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Publish output
+publish/
+
+# Test results
+TestResults/
+
+# Entity Framework
+Migrations/
+
+# Local secrets
+secrets.json
+/.vs
+/Ama.MultiValueDic/.vs/Ama.MultiValueDic/copilot-chat/4a584999/sessions
+/Ama.MultiValueDic/.vs/Ama.MultiValueDic/CopilotIndices/17.14.1091.29919
+/Ama.MultiValueDic/.vs/Ama.MultiValueDic/DesignTimeBuild
+/Ama.MultiValueDic/.vs/Ama.MultiValueDic/FileContentIndex
+/Ama.MultiValueDic/.vs/Ama.MultiValueDic/v17/TestStore/0
+/Ama.MultiValueDic/.vs
